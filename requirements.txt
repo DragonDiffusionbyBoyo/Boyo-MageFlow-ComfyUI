@@ -15,6 +15,7 @@
 #   transformers==5.5
 #   diffusers==0.38
 #   pillow==12.3
+#   loguru
 #
 # Given you're already on CUDA 13 / Ubuntu 24.04 in the Dragon Diffusion
 # Docker image for LTX, torch 2.13 should be fine on the same stack — but
