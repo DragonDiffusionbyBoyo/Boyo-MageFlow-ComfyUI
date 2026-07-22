@@ -1,0 +1,22 @@
+# These are NOT pip-installable as a package on their own — mage_flow ships
+# inside the microsoft/Mage repo and per its README is installed with:
+#
+#   cd Mage/mage_flow
+#   uv venv && source .venv/bin/activate
+#   <install pinned deps from the repo's own requirements/pyproject>
+#   pip install -e .
+#   # then, separately, with build isolation off (compiles against your
+#   # installed torch + CUDA toolkit):
+#   pip install flash-attn --no-build-isolation
+#
+# Repo-stated pins as of 2026-07-22 (verify against mage_flow's own
+# requirements file before trusting these, the repo is one day old):
+#   torch==2.13
+#   transformers==5.5
+#   diffusers==0.38
+#   pillow==12.3
+#
+# Given you're already on CUDA 13 / Ubuntu 24.04 in the Dragon Diffusion
+# Docker image for LTX, torch 2.13 should be fine on the same stack — but
+# don't pip install this requirements.txt blind, do the editable install
+# from the actual cloned repo into your ComfyUI venv instead.
